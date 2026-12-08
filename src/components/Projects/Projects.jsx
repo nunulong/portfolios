@@ -1,17 +1,18 @@
 import React from 'react';
-import { ExternalLink, Github, CheckCircle2 } from 'lucide-react';
+import { ExternalLink, Github } from 'lucide-react';
 import { projects } from './projectsData';
 import './Projects.css';
 
 const Projects = () => {
   return (
-    <div className="projects-section-wrap fade-in-up">
+    <div className="projects-section-wrap">
       <div className="container">
         {/* Header Bar */}
-        <div className="page-intro">
-          <span className="page-eyebrow">Portfolio</span>
-          <h1>Featured Projects</h1>
-          <p>Selected web applications, API integrations, and interactive tools.</p>
+        <div className="projects-header-bar">
+          <div className="projects-header-text">
+            <h1>Featured Projects</h1>
+            <p>Selected web applications, API integrations, and interactive tools.</p>
+          </div>
         </div>
 
         {/* Clean Responsive Project Cards Grid */}
@@ -19,19 +20,12 @@ const Projects = () => {
           {projects.map((project) => (
             <article key={project.id} className="grid-project-card">
               <div className="grid-card-media">
-                <div className="project-browser-bar" aria-hidden="true">
-                  <span />
-                  <span />
-                  <span />
-                </div>
-                <div className="grid-card-img-frame">
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    className="grid-card-img"
-                    loading="lazy"
-                  />
-                </div>
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="grid-card-img"
+                  loading="lazy"
+                />
               </div>
 
               <div className="grid-card-content">
@@ -44,17 +38,6 @@ const Projects = () => {
                 </div>
 
                 <p className="grid-card-desc">{project.description}</p>
-
-                {project.highlights && project.highlights.length > 0 && (
-                  <ul className="project-highlights-list">
-                    {project.highlights.map((item) => (
-                      <li key={item} className="project-highlight-item">
-                        <CheckCircle2 size={14} className="project-highlight-icon" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
 
                 <div className="project-tech-tags">
                   {project.tags.map((tag) => (
@@ -94,3 +77,4 @@ const Projects = () => {
 };
 
 export default Projects;
+

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Check, Copy, Send, Github, Linkedin } from 'lucide-react';
+import { Mail, Check, Copy, Send } from 'lucide-react';
 import './Contact.css';
 
 const Contact = () => {
@@ -7,20 +7,17 @@ const Contact = () => {
   const email = 'felix.wang.1026@gmail.com';
 
   const copyEmail = () => {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(email);
-    }
+    navigator.clipboard.writeText(email);
     setCopied(true);
     setTimeout(() => setCopied(false), 2200);
   };
 
   return (
-    <div className="contact-wrapper fade-in-up">
+    <div className="contact-wrapper">
       <div className="container">
         {/* Header */}
         <div className="page-intro">
-          <span className="page-eyebrow">Connect</span>
-          <h1>Let&apos;s Get in Touch</h1>
+          <h1>Let's Get in Touch</h1>
           <p>Send me a message or connect through direct channels.</p>
         </div>
 
@@ -29,40 +26,17 @@ const Contact = () => {
           {/* Direct Email with One-Click Copy */}
           <div className="contact-direct-strip">
             <a href={`mailto:${email}`} className="direct-mail-text">
-              <Mail size={18} className="direct-mail-icon" />
+              <Mail size={18} />
               <span>{email}</span>
             </a>
 
             <button
-              type="button"
               onClick={copyEmail}
               className={`copy-pill-btn ${copied ? 'copied' : ''}`}
               aria-label="Copy email address"
             >
-              {copied ? <Check size={13} /> : <Copy size={13} />}
-              <span>{copied ? 'Copied!' : 'Copy'}</span>
+              {copied ? 'Copied!' : 'Copy'}
             </button>
-          </div>
-
-          <div className="contact-social-row">
-            <a
-              href="https://github.com/nunulong"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="contact-social-chip"
-            >
-              <Github size={15} />
-              <span>GitHub</span>
-            </a>
-            <a
-              href="https://www.linkedin.com/in/ting-wang-3125a74b/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="contact-social-chip"
-            >
-              <Linkedin size={15} />
-              <span>LinkedIn</span>
-            </a>
           </div>
 
           {/* Formspree Form */}
@@ -109,6 +83,7 @@ const Contact = () => {
                 id="message"
                 name="message"
                 placeholder="What would you like to discuss?"
+                autoComplete="text"
                 required
                 className="field-textarea"
               />
