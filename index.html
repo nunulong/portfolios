@@ -8,9 +8,9 @@
       (function () {
         try {
           var s = localStorage.getItem('theme-preference');
-          var m = s === 'light' || s === 'dark' || s === 'auto' ? s : 'auto';
-          var d = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-          var t = m === 'auto' ? (d ? 'dark' : 'light') : m;
+          var t = s === 'light' || s === 'dark'
+            ? s
+            : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
           document.documentElement.setAttribute('data-theme', t);
           document.documentElement.style.colorScheme = t;
           var meta = document.querySelector('meta[name="theme-color"]');

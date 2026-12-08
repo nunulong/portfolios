@@ -1,21 +1,15 @@
 import React, { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
-import { Menu, X, ArrowUpRight, FileText, Sun, Monitor, Moon } from 'lucide-react';
+import { Menu, X, ArrowUpRight, FileText, Sun, Moon } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import './Nav.css';
-
-const THEME_OPTIONS = [
-  { value: 'light', label: 'Light', icon: Sun },
-  { value: 'auto', label: 'Auto', icon: Monitor },
-  { value: 'dark', label: 'Dark', icon: Moon },
-];
 
 const RESUME_URL =
   'https://docs.google.com/document/d/1bR3q7Yl94M_iFColMktUy24fWwgioBxB/edit?usp=drive_link&ouid=107575394346975930226&rtpof=true&sd=true';
 
 const Nav = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const { mode, setMode } = useTheme();
+  const { theme, toggleTheme } = useTheme();
 
   const toggleMenu = () => setMobileOpen((prev) => !prev);
   const closeMenu = () => setMobileOpen(false);
@@ -98,22 +92,15 @@ const Nav = () => {
 
         {/* Actions */}
         <div className="nav-actions">
-          <div className="theme-toggle" role="radiogroup" aria-label="Theme mode">
-            {THEME_OPTIONS.map(({ value, label, icon: Icon }) => (
-              <button
-                key={value}
-                type="button"
-                role="radio"
-                aria-checked={mode === value}
-                aria-label={`${label} mode`}
-                title={`${label} mode`}
-                onClick={() => setMode(value)}
-                className={`theme-toggle-btn ${mode === value ? 'active' : ''}`}
-              >
-                <Icon size={14} />
-              </button>
-            ))}
-          </div>
+          <button
+            type="button"
+            onClick={toggleTheme}
+            className="theme-toggle-btn"
+            aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+            title={theme === 'dark' ? 'Light mode' : 'Dark mode'}
+          >
+            {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
+          </button>
 
           <a
             href={RESUME_URL}
