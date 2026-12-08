@@ -3,7 +3,7 @@
 }
 
 .about-card-modern {
-  background: #ffffff;
+  background: var(--bg-card);
   border: 1px solid var(--border-main);
   border-radius: var(--radius-lg);
   padding: 3.5rem;

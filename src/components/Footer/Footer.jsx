@@ -1,5 +1,6 @@
 import React from 'react';
-import { Github, Linkedin, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
+import { GithubIcon, LinkedinIcon } from '../SocialIcons';
 import './Footer.css';
 
 const Footer = () => {
@@ -20,7 +21,7 @@ const Footer = () => {
             className="footer-social-link"
             aria-label="GitHub Profile"
           >
-            <Github size={18} />
+            <GithubIcon size={18} />
           </a>
           <a
             href="https://www.linkedin.com/in/ting-wang-3125a74b/"
@@ -29,7 +30,7 @@ const Footer = () => {
             className="footer-social-link"
             aria-label="LinkedIn Profile"
           >
-            <Linkedin size={18} />
+            <LinkedinIcon size={18} />
           </a>
           <a
             href="mailto:felix.wang.1026@gmail.com"
