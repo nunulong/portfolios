@@ -1,5 +1,5 @@
 .footer-clean {
-  background: #ffffff;
+  background: var(--bg-card);
   border-top: 1px solid var(--border-main);
   padding: 1.8rem 0;
   margin-top: auto;

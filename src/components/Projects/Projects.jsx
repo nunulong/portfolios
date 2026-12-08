@@ -1,5 +1,6 @@
 import React from 'react';
-import { ExternalLink, Github } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
+import { GithubIcon } from '../SocialIcons';
 import { projects } from './projectsData';
 import './Projects.css';
 
@@ -63,7 +64,7 @@ const Projects = () => {
                     rel="noopener noreferrer"
                     className="btn btn-outline"
                   >
-                    <Github size={14} />
+                    <GithubIcon size={14} />
                     <span>View Code</span>
                   </a>
                 </div>

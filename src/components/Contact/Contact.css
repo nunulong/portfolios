@@ -5,7 +5,7 @@
 .contact-card-modern {
   max-width: 620px;
   margin: 0 auto;
-  background: #ffffff;
+  background: var(--bg-card);
   border: 1px solid var(--border-main);
   border-radius: var(--radius-lg);
   padding: 3.2rem;
@@ -51,7 +51,7 @@
   padding: 0.35rem 0.8rem;
   border-radius: var(--radius-pill);
   border: 1px solid var(--border-main);
-  background: #ffffff;
+  background: var(--bg-card);
   color: var(--text-main);
   transition: all var(--transition-fast);
 }
@@ -62,9 +62,9 @@
 }
 
 .copy-pill-btn.copied {
-  border-color: #10b981;
-  color: #10b981;
-  background: #f0fdf4;
+  border-color: var(--status-border);
+  color: var(--status-text);
+  background: var(--status-bg);
 }
 
 /* Form */
@@ -94,7 +94,7 @@
   border-radius: var(--radius-sm);
   font-size: 0.95rem;
   color: var(--text-title);
-  background: #ffffff;
+  background: var(--bg-card);
   transition: all var(--transition-fast);
   outline: none;
 }
@@ -102,7 +102,7 @@
 .field-input:focus,
 .field-textarea:focus {
   border-color: var(--text-title);
-  box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.08);
+  box-shadow: var(--focus-ring);
 }
 
 .field-textarea {
