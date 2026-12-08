@@ -5,64 +5,64 @@
 .skills-cards-duo {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 2rem;
-  margin-bottom: 2.5rem;
+  gap: 1.75rem;
+  margin-bottom: 2rem;
 }
 
 .skill-domain-card {
-  background: #ffffff;
+  background: var(--bg-card);
   border: 1px solid var(--border-main);
   border-radius: var(--radius-lg);
-  padding: 2.6rem;
+  padding: 2.4rem;
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
-  transition: all var(--transition-normal);
+  gap: 1.35rem;
+  transition: transform var(--transition-normal), border-color var(--transition-normal), box-shadow var(--transition-normal);
 }
 
 .skill-domain-card:hover {
   border-color: var(--border-hover);
-  box-shadow: var(--shadow-hover);
+  box-shadow: var(--shadow-lg);
   transform: translateY(-2px);
 }
 
 .domain-card-head {
   display: flex;
   align-items: center;
-  gap: 0.85rem;
+  gap: 0.9rem;
 }
 
 .domain-icon-wrapper {
   width: 42px;
   height: 42px;
   border-radius: var(--radius-sm);
-  background: var(--bg-muted);
-  border: 1px solid var(--border-main);
+  background: var(--accent-blue-light);
+  border: 1px solid var(--accent-blue-border);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--text-title);
+  color: var(--accent-blue);
   flex-shrink: 0;
 }
 
 .domain-card-head h2 {
-  font-size: 1.45rem;
+  font-size: 1.38rem;
   font-weight: 700;
   color: var(--text-title);
   letter-spacing: -0.02em;
 }
 
 .domain-intro-text {
-  font-size: 0.98rem;
-  line-height: 1.7;
+  font-size: 0.96rem;
+  line-height: 1.72;
   color: var(--text-body);
 }
 
 .domain-pills-wrap {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.65rem;
+  gap: 0.6rem;
   margin-top: auto;
   padding-top: 1.25rem;
   border-top: 1px solid var(--border-main);
@@ -72,22 +72,22 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.5rem 0.95rem;
+  padding: 0.48rem 0.9rem;
   background: var(--bg-subtle);
   border: 1px solid var(--border-main);
   border-radius: var(--radius-pill);
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   font-weight: 600;
   color: var(--text-main);
   transition: all var(--transition-fast);
 }
 
 .modern-skill-pill:hover {
-  background: #ffffff;
-  border-color: var(--text-title);
+  background: var(--bg-elevated);
+  border-color: var(--border-hover);
   color: var(--text-title);
   transform: translateY(-1px);
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  box-shadow: var(--shadow-xs);
 }
 
 .pill-dot-indicator {
@@ -99,24 +99,25 @@
 
 /* Practices Strip */
 .practices-bar {
-  background: var(--bg-subtle);
+  background: var(--bg-card);
   border: 1px solid var(--border-main);
   border-radius: var(--radius-md);
-  padding: 1.5rem 2rem;
+  padding: 1.45rem 1.85rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 1.2rem;
+  gap: 1.15rem;
+  box-shadow: var(--shadow-xs);
 }
 
 .practices-bar-title {
-  font-size: 0.95rem;
+  font-size: 0.94rem;
   font-weight: 700;
   color: var(--text-title);
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.55rem;
 }
 
 .practices-tags {
@@ -126,10 +127,10 @@
 }
 
 .practice-tag-item {
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   font-weight: 500;
-  color: var(--text-body);
-  background: #ffffff;
+  color: var(--text-main);
+  background: var(--bg-subtle);
   padding: 0.35rem 0.8rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-main);
@@ -141,6 +142,10 @@
   }
 
   .skill-domain-card {
-    padding: 1.8rem;
+    padding: 1.75rem;
+  }
+
+  .practices-bar {
+    padding: 1.25rem;
   }
 }
