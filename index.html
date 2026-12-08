@@ -3,25 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#ffffff" />
-    <script>
-      (function () {
-        try {
-          var saved = localStorage.getItem('theme-preference');
-          var mode = saved === 'light' || saved === 'dark' || saved === 'auto' ? saved : 'auto';
-          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-          var resolved = mode === 'auto' ? (prefersDark ? 'dark' : 'light') : mode;
-          var root = document.documentElement;
-          root.setAttribute('data-theme', resolved);
-          root.setAttribute('data-theme-mode', mode);
-          root.style.colorScheme = resolved;
-          var meta = document.querySelector('meta[name="theme-color"]');
-          if (meta) {
-            meta.setAttribute('content', resolved === 'dark' ? '#090d16' : '#ffffff');
-          }
-        } catch (e) {}
-      })();
-    </script>
+    <meta name="theme-color" content="#0a0d14" />
     <meta
       name="description"
       content="Ting Wang - Software Engineer & Full-Stack Developer Portfolio. Building high-performance web applications, scalable backends, and elegant user experiences."
@@ -50,8 +32,8 @@
     />
 
     <title>Ting Wang | Software Engineer</title>
-    <script type="module" crossorigin src="./assets/index-DNVSBPLP.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Jwdev5mu.css">
+    <script type="module" crossorigin src="./assets/index-CvJA6AvQ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-vGlr82JV.css">
   </head>
   <body>
     <div id="root"></div>
